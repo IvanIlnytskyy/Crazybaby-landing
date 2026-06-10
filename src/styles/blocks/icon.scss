@@ -1,0 +1,55 @@
+.icon {
+  display: block;
+  height: 24px;
+  width: 24px;
+  background-size: contain;
+  transition: 300ms ease-in-out;
+
+  @include on-mobile {
+  &--buy,
+  &--switcher {
+      display: none;
+    }
+  }
+
+  @include on-tablet {
+    height: 32px;
+    width: 32px;
+  }
+
+  &:hover {
+    transform: scale(1.3);
+  }
+
+  &--menu {
+    background-image: url(../icons/icon-burger-menu.png);
+  }
+
+  &--close {
+    background-image: url(../images/close.png);
+  }
+
+  &--switcher button {
+  background: none;
+  border: none;
+  color: #828282;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+&--switcher button.active {
+  color: #333;
+}
+
+&--buy {
+  background: #333;
+  color: white;
+  width: 100px;
+  padding-top: 16px;
+  padding-bottom: 17px;
+  height: 48px;
+  box-sizing: border-box;
+  border: none;
+  cursor: pointer;
+}
+}

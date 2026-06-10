@@ -1,0 +1,26 @@
+.links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+  margin-bottom: 20px;
+
+  @include on-tablet {
+    margin-bottom: 30px;
+    gap: 60px;
+  }
+
+  &__link {
+    display: flex;
+    gap: 40px;
+
+    @include on-tablet {
+      gap: 49px;
+    }
+  }
+
+  &__copyright {
+    color: #BDBDBD;
+  }
+}

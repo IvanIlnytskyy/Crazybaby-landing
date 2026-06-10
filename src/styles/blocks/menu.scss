@@ -1,0 +1,14 @@
+.menu {
+  box-sizing: border-box;
+  height: 100%;
+  background-color: #F7F7F7;
+  overflow: auto;
+  font-weight: 400;
+
+  &__top {
+    margin-bottom: 32px;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+  }
+}

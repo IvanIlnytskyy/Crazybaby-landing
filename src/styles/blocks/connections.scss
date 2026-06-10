@@ -1,0 +1,146 @@
+.connections {
+  display: grid;
+  grid-template-columns: 1fr;
+
+  @include on-tablet {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 21px;
+  }
+
+  @include on-desktop {
+    gap: 27.85px;
+  }
+}
+
+.connection__title {
+  margin: 0;
+  margin-bottom: 48px;
+
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 100%;
+
+  @include on-tablet {
+    margin-bottom: 56px;
+    font-size: 40px;
+  }
+
+  @include on-desktop {
+    font-size: 48px;
+  }
+}
+
+.connection {
+  grid-column: 1 / -1;
+
+      @include on-tablet {
+      grid-column: 2 / 3;
+      }
+
+  &__button {
+    display: block;
+    width: 102px;
+    height: 40px;
+    background-color: #CFEFF0;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 14px;
+    text-align: center;
+    cursor: pointer;
+    color: #fff;
+    text-decoration: none;
+    margin-top: 10px;
+    border:
+      2px,
+      solid transparent;
+    box-sizing: border-box;
+    transition: all 0.3s ease-in-out;
+
+    &.active {
+    background-color: #0DB2B3; // активна
+    cursor: pointer;
+
+    &:hover {
+      background-color: #0C797A;
+    }
+  }
+
+    @include on-desktop {
+    width: 123.66px;
+    }
+  }
+
+  &__message {
+    padding: 14px 16px;
+    background-color: #f8f8fa;
+    border:
+      1px,
+      solid transparent;
+    box-sizing: border-box;
+    height: 148px;
+    resize: none;
+    border-color:#828282;
+    transition: all 0.3s ease-in-out;
+
+    &::placeholder {
+      font-family: Inter, sans-serif;
+      font-size: 16px;
+      line-height: 24px;
+      font-weight: 400;
+    }
+
+    &:focus {
+      outline: none;
+      border-color:#EB5757;
+    }
+
+      &:valid {
+    border-color: #0C797A;
+  }
+  }
+
+  &__inputs {
+    display: grid;
+    row-gap: 20px;
+    grid-column: 1 / -1;
+    width: 100%;
+
+    @include on-tablet {
+      grid-column: 1 / -1;
+    }
+
+    @include on-desktop {
+      grid-column: span 5;
+    }
+  }
+
+  &__input {
+    padding: 14px 16px;
+    background-color: #f8f8fa;
+    box-sizing: border-box;
+    border: 1px solid #828282;
+    transition: all 0.3s ease-in-out;
+
+    &::placeholder {
+      font-family: Inter, sans-serif;
+      font-size: 16px;
+      line-height: 24px;
+      font-weight: 400;
+    }
+
+    &:focus {
+      outline: none;
+      border-color: #EB5757;
+    }
+
+    &:valid {
+    border-color: #0C797A;
+    }
+
+    &:invalid:not(:placeholder-shown) {
+      color: #EB5757;
+    }
+  }
+}
+
